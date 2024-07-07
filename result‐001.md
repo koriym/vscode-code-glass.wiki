@@ -2,6 +2,11 @@
 
 https://github.com/koriym/Koriym.CodeGlass/tree/894ec00e475bda019f7677dd9d267e57fceae41d
 
+## Prompt
+
+```
+prompt: `Add appropriate comments to the following code while preserving its original structure. Only return the commented code:\n\n${code}`,
+```
 ## Model
 
 ```
